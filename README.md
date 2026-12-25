@@ -1,6 +1,3 @@
-# r51 mermaid probe v2
+# ruleset-escape-lab
 
-```mermaid
-graph TD
-A["CLEAN-OK"] --> B["y"]
-```
+r37 lab repo for ruleset escape probes
