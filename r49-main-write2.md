@@ -1,1 +1,0 @@
-r49 main write attempt under update rule
